@@ -1,0 +1,6 @@
+### Building software with AI agents
+
+I'm working out how AI agents can build a real system across several repos without losing track of what its words mean. The proving ground is a website for playing Go, and what keeps the agents consistent is a shared semantic layer: glossaries, an ontology and rules checked in CI.
+
+- **[How this is built](https://github.com/pstephenwille/go-game-domain/blob/main/HOW-THIS-IS-BUILT.md)**: the whole system on one page
+- **[go.swille.site](https://go.swille.site)**: play it
